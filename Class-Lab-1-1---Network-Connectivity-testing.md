@@ -1,0 +1,1 @@
+Went through and tested a simple network connection and tested the following commands: ping, tracert, and nslookup. Finally was introduced to the concepts of IP addresses and hostnames.
