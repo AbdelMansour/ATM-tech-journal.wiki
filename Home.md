@@ -1,4 +1,4 @@
 # ATM's Tech Journal
-##Class Journals
+## Class Journals
 * [[NET150]]
 ***
